@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "practice-01-ai-agents_part_2", "practice-01-ai-agents_part_2.esproj", "{42AA87FD-2BD1-A03D-28DE-1FEA17DB4371}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{42AA87FD-2BD1-A03D-28DE-1FEA17DB4371}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42AA87FD-2BD1-A03D-28DE-1FEA17DB4371}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42AA87FD-2BD1-A03D-28DE-1FEA17DB4371}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{42AA87FD-2BD1-A03D-28DE-1FEA17DB4371}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42AA87FD-2BD1-A03D-28DE-1FEA17DB4371}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42AA87FD-2BD1-A03D-28DE-1FEA17DB4371}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C8FAE3B-729D-4194-929E-82D1D494B54C}
+	EndGlobalSection
+EndGlobal
